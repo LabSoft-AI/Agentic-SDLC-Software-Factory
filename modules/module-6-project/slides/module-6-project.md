@@ -136,12 +136,12 @@ The biggest chunk is "kata works" — 15 points. If I can clone your repo, run d
 **Content:**
 | Day | Activity |
 |-----|----------|
-| Mon 20.4. | Project consultation (not mandatory) |
-| Wed 22.4. | Project consultation (not mandatory) |
-| **Fri 24.4.** | **Project presentations** |
+| Mon 30.11. | Project consultation (not mandatory) |
+| Wed 02.12. | Project consultation (not mandatory) |
+| **Fri 04.12.** | **Project presentations + final test (mandatory)** |
 
 **Notes:**
-Monday and Wednesday are open consultation days — come if you're stuck. Friday is presentations. Be ready to demo your kata and show your CI/CD pipeline.
+Monday and Wednesday are open consultation days — come if you're stuck. Friday 04.12 is the project presentation and the final test. Be ready to demo your kata, show your CI/CD pipeline, and answer questions on the architecture and process.
 
 ---
 

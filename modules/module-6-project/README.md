@@ -137,9 +137,9 @@ and does not replace any requirement in Parts 1–5.
 
 | Day | Activity |
 |-----|----------|
-| Mon 20.4. | Project consultation (not mandatory) |
-| Wed 22.4. | Project consultation (not mandatory) |
-| **Fri 24.4.** | **Project presentations (mandatory)** |
+| Mon 30.11. | Project consultation (not mandatory) |
+| Wed 02.12. | Project consultation (not mandatory) |
+| **Fri 04.12.** | **Project presentations + final test (mandatory)** |
 
 ## Grading (45 pts)
 
