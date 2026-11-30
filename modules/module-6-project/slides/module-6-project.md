@@ -98,7 +98,7 @@ The README is the first thing anyone sees. Make it professional. Include build i
 
 ---
 
-## Slide 8: Bonus — Story Orchestrator Agent
+## Slide 8: Bonus — Designing the Loop
 **Type:** content
 **Content:**
 - Optional: +5 points
@@ -110,7 +110,7 @@ The README is the first thing anyone sees. Make it professional. Include build i
 - Config: `.kiro/agents/story-orchestrator.json` or `.opencode/agents/story-orchestrator.md`
 
 **Notes:**
-The orchestrator is the next step after Module 5. Instead of copying each story into the TDD/BDD agent by hand, the orchestrator does it: one story at a time, wait for GREEN, update progress, repeat. Guardrails matter: it must not write code itself, must not commit RED, and must stop on the first failing scenario instead of skipping ahead. Include the config and a run log in your final PR.
+Designing the Loop means building an orchestrator that drives the TDD/BDD agent through the story queue. Instead of copying each story into the TDD/BDD agent by hand, the orchestrator does it: one story at a time, wait for GREEN, update progress, repeat. Guardrails matter: it must not write code itself, must not commit RED, and must stop on the first failing scenario instead of skipping ahead. Include the config and a run log in your final PR.
 
 ---
 
@@ -124,7 +124,7 @@ The orchestrator is the next step after Module 5. Instead of copying each story 
 | TDD discipline visible in CI/CD history | 10 |
 | Sphinx documentation site on GitHub Pages | 5 |
 | Professional README + LICENSE | 5 |
-| **Bonus:** Story orchestrator agent (optional) | +5 |
+| **Bonus:** Designing the Loop (story orchestrator agent, optional) | +5 |
 
 **Notes:**
 The biggest chunk is "kata works" — 15 points. If I can clone your repo, run docker build and docker run, and the kata works, that's 15 points. TDD discipline is the second biggest — I look at your CI/CD history for incremental GREEN commits. The bonus is optional: an orchestrator agent that feeds one story at a time to your TDD/BDD agent and stops only when the story queue is empty.
@@ -137,11 +137,10 @@ The biggest chunk is "kata works" — 15 points. If I can clone your repo, run d
 | Day | Activity |
 |-----|----------|
 | Mon 30.11. | Project consultation (not mandatory) |
-| Wed 02.12. | Project consultation (not mandatory) |
 | **Fri 04.12.** | **Project presentations + final test (mandatory)** |
 
 **Notes:**
-Monday and Wednesday are open consultation days — come if you're stuck. Friday 04.12 is the project presentation and the final test. Be ready to demo your kata, show your CI/CD pipeline, and answer questions on the architecture and process.
+Monday is the open consultation day — come if you're stuck. Friday 04.12 is the project presentation and the final test. Be ready to demo your kata, show your CI/CD pipeline, and answer questions on the architecture and process.
 
 ---
 

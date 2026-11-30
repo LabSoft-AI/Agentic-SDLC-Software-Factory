@@ -85,7 +85,7 @@
 
 ---
 
-## Part 6: Bonus — Story Orchestrator Agent
+## Part 6: Bonus — Designing the Loop
 
 > **Optional.** This bonus does not replace any Part 1–5 requirement. Do it
 > only after the kata is functional and at least one story is implemented

@@ -109,7 +109,7 @@ Once all stories are implemented and tests pass, create a root `README.md`:
 
 Add a `LICENSE` file (MIT recommended) to the repository root.
 
-### 8. Bonus: Story Orchestrator Agent (Optional)
+### 8. Bonus: Designing the Loop (Optional)
 
 Build an agent that runs the story loop for you. The orchestrator reads the
 story inventory, picks the next unimplemented story, feeds it to the TDD/BDD
@@ -138,7 +138,6 @@ and does not replace any requirement in Parts 1–5.
 | Day | Activity |
 |-----|----------|
 | Mon 30.11. | Project consultation (not mandatory) |
-| Wed 02.12. | Project consultation (not mandatory) |
 | **Fri 04.12.** | **Project presentations + final test (mandatory)** |
 
 ## Grading (45 pts)
@@ -151,7 +150,7 @@ and does not replace any requirement in Parts 1–5.
 | Sphinx documentation site on GitHub Pages | 5 |
 | Professional README + LICENSE | 5 |
 
-**Bonus:** A working story orchestrator agent adds +5 points on top of the 45.
+**Bonus:** Designing the Loop (a working story orchestrator agent) adds +5 points on top of the 45.
 
 ## Deliverables
 
