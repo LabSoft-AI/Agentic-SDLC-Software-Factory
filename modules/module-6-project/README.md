@@ -6,6 +6,7 @@
 - Demonstrate TDD/BDD discipline with CI/CD evidence
 - Build professional documentation with Sphinx and GitHub Pages
 - Deliver a complete, tested, documented, and deployable kata project
+- (Bonus) Automate the story loop with an orchestrator agent that drives the TDD/BDD agent
 
 ## Overview
 
@@ -108,6 +109,30 @@ Once all stories are implemented and tests pass, create a root `README.md`:
 
 Add a `LICENSE` file (MIT recommended) to the repository root.
 
+### 8. Bonus: Story Orchestrator Agent (Optional)
+
+Build an agent that runs the story loop for you. The orchestrator reads the
+story inventory, picks the next unimplemented story, feeds it to the TDD/BDD
+agent, waits until every scenario of that story is GREEN, marks it complete,
+and moves to the next story. It stops when the queue is empty or a scenario
+fails.
+
+The orchestrator does not write code itself. It coordinates the TDD/BDD agent
+and enforces the same discipline: one story at a time, one commit per GREEN
+scenario, no RED commits, no skipping a failing story.
+
+Create it at `.kiro/agents/story-orchestrator.json` (Kiro) or
+`.opencode/agents/story-orchestrator.md` (OpenCode). A useful run provides:
+
+- The ordered story queue and the next selected story
+- A transcript of the orchestrator handing each story to the TDD/BDD agent
+- The updated `docs/user-stories/README.md` with completed stories
+- A dry-run mode that lists the queue without changing files
+- A clean stop with the failing Scenario ID when something goes wrong
+
+Add a short description and the run log to your final PR. This is optional
+and does not replace any requirement in Parts 1–5.
+
 ## Timeline
 
 | Day | Activity |
@@ -126,6 +151,8 @@ Add a `LICENSE` file (MIT recommended) to the repository root.
 | Sphinx documentation site on GitHub Pages | 5 |
 | Professional README + LICENSE | 5 |
 
+**Bonus:** A working story orchestrator agent adds +5 points on top of the 45.
+
 ## Deliverables
 
 - [ ] PR with all implemented user stories
@@ -134,3 +161,4 @@ Add a `LICENSE` file (MIT recommended) to the repository root.
 - [ ] Live Sphinx documentation site
 - [ ] Documentation CI/CD workflow deploying to GitHub Pages
 - [ ] Professional README + LICENSE
+- [ ] (Bonus) Story orchestrator config and run log

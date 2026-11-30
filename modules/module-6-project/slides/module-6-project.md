@@ -98,7 +98,7 @@ The README is the first thing anyone sees. Make it professional. Include build i
 
 ---
 
-## Slide 8: Grading (45 pts)
+## Slide 8: Grading (45 pts + 5 bonus)
 **Type:** content
 **Content:**
 | Criterion | Points |
@@ -108,9 +108,10 @@ The README is the first thing anyone sees. Make it professional. Include build i
 | TDD discipline visible in CI/CD history | 10 |
 | Sphinx documentation site on GitHub Pages | 5 |
 | Professional README + LICENSE | 5 |
+| **Bonus:** Story orchestrator agent (optional) | +5 |
 
 **Notes:**
-The biggest chunk is "kata works" — 15 points. If I can clone your repo, run docker build and docker run, and the kata works, that's 15 points. TDD discipline is the second biggest — I look at your CI/CD history for incremental GREEN commits.
+The biggest chunk is "kata works" — 15 points. If I can clone your repo, run docker build and docker run, and the kata works, that's 15 points. TDD discipline is the second biggest — I look at your CI/CD history for incremental GREEN commits. The bonus is optional: an orchestrator agent that feeds one story at a time to your TDD/BDD agent and stops only when the story queue is empty.
 
 ---
 
