@@ -98,7 +98,23 @@ The README is the first thing anyone sees. Make it professional. Include build i
 
 ---
 
-## Slide 8: Grading (45 pts + 5 bonus)
+## Slide 8: Bonus — Story Orchestrator Agent
+**Type:** content
+**Content:**
+- Optional: +5 points
+- Reads `docs/user-stories/README.md` and builds the story queue
+- Picks one story and feeds it to the TDD/BDD agent
+- Waits until every scenario in that story is GREEN
+- Updates the inventory and moves to the next story
+- Stops on failure and reports the Scenario ID
+- Config: `.kiro/agents/story-orchestrator.json` or `.opencode/agents/story-orchestrator.md`
+
+**Notes:**
+The orchestrator is the next step after Module 5. Instead of copying each story into the TDD/BDD agent by hand, the orchestrator does it: one story at a time, wait for GREEN, update progress, repeat. Guardrails matter: it must not write code itself, must not commit RED, and must stop on the first failing scenario instead of skipping ahead. Include the config and a run log in your final PR.
+
+---
+
+## Slide 9: Grading (45 pts + 5 bonus)
 **Type:** content
 **Content:**
 | Criterion | Points |
@@ -115,7 +131,7 @@ The biggest chunk is "kata works" — 15 points. If I can clone your repo, run d
 
 ---
 
-## Slide 9: Timeline
+## Slide 10: Timeline
 **Type:** content
 **Content:**
 | Day | Activity |
@@ -129,8 +145,8 @@ Monday and Wednesday are open consultation days — come if you're stuck. Friday
 
 ---
 
-## Slide 10: Go Build
-**Type:** closing
+## Slide 11: Go Build
+**Type:** storytelling
 **Content:**
 You have all the agents.
 You have all the tools.
